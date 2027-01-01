@@ -1,8 +1,52 @@
 {
-  "count": 2597,
-  "published": 2385,
+  "count": 2601,
+  "published": 2389,
   "drafts": 212,
   "reports": [
+    {
+      "title": "NVR, Inc. (NYSE: NVR) — Four-Master Investment Research Report",
+      "path": "reports/NVR/NVR-research-20270101.md",
+      "bucket": "公司",
+      "group": "NVR",
+      "series": "",
+      "type": "研究",
+      "date": "2027-01-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before",
+      "path": "reports/NVR/NVR-quality-screen-20270101.md",
+      "bucket": "公司",
+      "group": "NVR",
+      "series": "",
+      "type": "筛选",
+      "date": "2027-01-01",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "NVR (NYSE: NVR) Five-Year Earnings Review, FY2021–FY2025 and 9M 2026: Buybacks Hid a Profit Decline, and the Land Bill Is Still Growing",
+      "path": "reports/NVR/NVR-earnings-FY2021-FY2025-精读-20270101.md",
+      "bucket": "公司",
+      "group": "NVR",
+      "series": "",
+      "type": "财报",
+      "date": "2027-01-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions",
+      "path": "reports/HomeBuilding-funnel-20270101.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2027-01-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "T-Mobile US Quality Screen: Pass on All 7 Metrics, but the Sprint Years (2020–2022) Would Have Failed on Their Own",
       "path": "reports/T-Mobile/T-Mobile-quality-screen-20261225.md",
@@ -81,8 +125,63 @@
       "ticker": ""
     },
     {
+      "title": "Hershey (NYSE: HSY) Q3 2026 Earnings Review: The Profit Beat Came From Cocoa and a Tariff Refund, While Volume Fell 10%",
+      "path": "reports/Hershey/Hershey-earnings-2026Q3-精读-20261221.md",
+      "bucket": "公司",
+      "group": "Hershey",
+      "series": "",
+      "type": "财报",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "Hershey (NYSE: HSY) Buffett Pre-Buy Checklist: A Good Business, but No Margin of Safety",
+      "path": "reports/Hershey/Hershey-checklist-20261221.md",
+      "bucket": "公司",
+      "group": "Hershey",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "The Hershey Company (NYSE: HSY) — 10-Year Capital Allocation Scorecard and Owner Earnings Audit",
+      "path": "reports/Hershey/Hershey-capital-allocation-20261221.md",
+      "bucket": "公司",
+      "group": "Hershey",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价",
       "path": "reports/AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录",
+      "path": "reports/AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？",
+      "path": "reports/AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md",
       "bucket": "专题",
       "group": "AI产业研究",
       "series": "",
@@ -114,65 +213,10 @@
       "ticker": ""
     },
     {
-      "title": "从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录",
-      "path": "reports/AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md",
-      "bucket": "专题",
-      "group": "AI产业研究",
-      "series": "",
-      "type": "研究",
-      "date": "2026-12-21",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？",
-      "path": "reports/AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md",
-      "bucket": "专题",
-      "group": "AI产业研究",
-      "series": "",
-      "type": "研究",
-      "date": "2026-12-21",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
       "title": "重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？",
       "path": "reports/AI产业研究/AI-2027-中文摘译与解读-20261221.md",
       "bucket": "专题",
       "group": "AI产业研究",
-      "series": "",
-      "type": "研究",
-      "date": "2026-12-21",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "Hershey (NYSE: HSY) Q3 2026 Earnings Review: The Profit Beat Came From Cocoa and a Tariff Refund, While Volume Fell 10%",
-      "path": "reports/Hershey/Hershey-earnings-2026Q3-精读-20261221.md",
-      "bucket": "公司",
-      "group": "Hershey",
-      "series": "",
-      "type": "财报",
-      "date": "2026-12-21",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "Hershey (NYSE: HSY) Buffett Pre-Buy Checklist: A Good Business, but No Margin of Safety",
-      "path": "reports/Hershey/Hershey-checklist-20261221.md",
-      "bucket": "公司",
-      "group": "Hershey",
-      "series": "",
-      "type": "研究",
-      "date": "2026-12-21",
-      "date_source": "文件名",
-      "ticker": ""
-    },
-    {
-      "title": "The Hershey Company (NYSE: HSY) — 10-Year Capital Allocation Scorecard and Owner Earnings Audit",
-      "path": "reports/Hershey/Hershey-capital-allocation-20261221.md",
-      "bucket": "公司",
-      "group": "Hershey",
       "series": "",
       "type": "研究",
       "date": "2026-12-21",

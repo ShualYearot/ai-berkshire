@@ -22,7 +22,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2385 份报告（含底稿）· 123 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-25。
+> 📊 全部 2389 份报告（含底稿）· 123 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2027-01-01。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -705,18 +705,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2385 份报告 · 123 家公司 · 29 个专题 · 更新至 2026-12-25
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2389 份报告 · 123 家公司 · 29 个专题 · 更新至 2027-01-01
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
+| 2027-01-01 | [NVR, Inc. (NYSE: NVR) — Four-Master Investment Research Report](reports/NVR/NVR-research-20270101.md) | NVR |
+| 2027-01-01 | [NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before](reports/NVR/NVR-quality-screen-20270101.md) | NVR |
+| 2027-01-01 | [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](reports/HomeBuilding-funnel-20270101.md) | 综合与横评 |
 | 2026-12-25 | [T-Mobile US Quality Screen: Pass on All 7 Metrics, but the Sprint Years (2020–2022) Would Have Failed on Their Own](reports/T-Mobile/T-Mobile-quality-screen-20261225.md) | T-Mobile |
 | 2026-12-25 | [Build-A-Bear Workshop (NYSE: BBW) — Capital Allocation Scorecard & Owner Earnings Audit](reports/Build-A-Bear/Build-A-Bear-capital-allocation-20261225.md) | Build-A-Bear |
 | 2026-12-25 | [T-Mobile US (NASDAQ: TMUS) — Four-Master Investment Research Report](reports/T-Mobile/T-Mobile-research-20261225.md) | T-Mobile |
-| 2026-12-24 | [读 Anthropic｜AI 批量造出强化学习环境，谁来挑那 2%？](reports/AI产业研究/Anthropic-AI如何改变AI研究-20261224.md) | AI产业研究 |
-| 2026-12-23 | [The Hershey Company (NYSE: HSY) — Incentive, Mental-Models and Lollapalooza Audit](reports/Hershey/Hershey-incentives-20261223.md) | Hershey |
-| 2026-12-22 | [五粮液值不值 75 元？从每吨酒赚多少钱，算到每年能不能分 200 亿](reports/五粮液/五粮液-research-20261222.md) | 五粮液 |
 
 <!-- REPORTS-INDEX:END -->
 

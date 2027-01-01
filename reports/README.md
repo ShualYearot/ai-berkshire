@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2385 份报告** · **123 家公司** · **29 个专题** · 最近更新 2026-12-25
+**2389 份报告** · **123 家公司** · **29 个专题** · 最近更新 2027-01-01
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -14,6 +14,10 @@
 
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
+| 2027-01-01 | [NVR, Inc. (NYSE: NVR) — Four-Master Investment Research Report](NVR/NVR-research-20270101.md) | NVR | 研究 |
+| 2027-01-01 | [NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before](NVR/NVR-quality-screen-20270101.md) | NVR | 筛选 |
+| 2027-01-01 | [NVR (NYSE: NVR) Five-Year Earnings Review, FY2021–FY2025 and 9M 2026: Buybacks Hid a Profit Decline, and the Land Bill Is Still Growing](NVR/NVR-earnings-FY2021-FY2025-精读-20270101.md) | NVR | 财报 |
+| 2027-01-01 | [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](HomeBuilding-funnel-20270101.md) | 综合与横评 | 筛选 |
 | 2026-12-25 | [T-Mobile US Quality Screen: Pass on All 7 Metrics, but the Sprint Years (2020–2022) Would Have Failed on Their Own](T-Mobile/T-Mobile-quality-screen-20261225.md) | T-Mobile | 筛选 |
 | 2026-12-25 | [Build-A-Bear Workshop (NYSE: BBW) — Capital Allocation Scorecard & Owner Earnings Audit](Build-A-Bear/Build-A-Bear-capital-allocation-20261225.md) | Build-A-Bear | 研究 |
 | 2026-12-25 | [T-Mobile US (NASDAQ: TMUS) — Four-Master Investment Research Report](T-Mobile/T-Mobile-research-20261225.md) | T-Mobile | 研究 |
@@ -21,21 +25,19 @@
 | 2026-12-23 | [The Hershey Company (NYSE: HSY) — Incentive, Mental-Models and Lollapalooza Audit](Hershey/Hershey-incentives-20261223.md) | Hershey | 研究 |
 | 2026-12-22 | [五粮液值不值 75 元？从每吨酒赚多少钱，算到每年能不能分 200 亿](五粮液/五粮液-research-20261222.md) | 五粮液 | 研究 |
 | 2026-12-22 | [当智能越来越廉价，普通打工人的未来在哪里？](AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) | AI产业研究 | 公众号 |
-| 2026-12-21 | [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) | AI产业研究 | 研究 |
-| 2026-12-21 | [读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？](AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md) | AI产业研究 | 研究 |
 | 2026-12-21 | [Hershey (NYSE: HSY) Q3 2026 Earnings Review: The Profit Beat Came From Cocoa and a Tariff Refund, While Volume Fell 10%](Hershey/Hershey-earnings-2026Q3-精读-20261221.md) | Hershey | 财报 |
 | 2026-12-21 | [Hershey (NYSE: HSY) Buffett Pre-Buy Checklist: A Good Business, but No Margin of Safety](Hershey/Hershey-checklist-20261221.md) | Hershey | 研究 |
+| 2026-12-21 | [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) | AI产业研究 | 研究 |
+| 2026-12-21 | [读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？](AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md) | AI产业研究 | 研究 |
 | 2026-12-20 | [Build-A-Bear Workshop (NYSE: BBW) — Four-Master Investment Research Report](Build-A-Bear/Build-A-Bear-research-20261220.md) | Build-A-Bear | 研究 |
 | 2026-12-20 | [Build-A-Bear Quality Screen: Exempt Pass, but 10-Year Net Margin Fails and Recent Results Weaken](Build-A-Bear/Build-A-Bear-quality-screen-en-20261220.md) | Build-A-Bear | 筛选 |
 | 2026-12-19 | [Lennar Quality Screen: Boundary Pass, Cash Conversion Needs Re-check](Lennar/Lennar-quality-screen-en-20261219.md) | Lennar | 筛选 |
 | 2026-12-19 | [Lennar 去劣筛选：边界通过，现金转化一条待复核](Lennar/Lennar-quality-screen-20261219.md) | Lennar | 筛选 |
 | 2026-12-19 | [AI 应用漏斗筛选：90 家到 3 家（2026-12）](AI应用-funnel-20261219.md) | 综合与横评 | 筛选 |
 | 2026-12-19 | [AI 全产业链漏斗筛选：98 家到 3 家（2026-12）](AI全产业链-funnel-20261219.md) | 综合与横评 | 筛选 |
-| 2026-12-19 | [AI Full Value Chain Funnel Screen: 98 Companies to 3 (Dec 2026, English)](AI全产业链-funnel-20261219-en.md) | 综合与横评 | 筛选 |
 | 2026-12-19 | [UnitedHealth Stopped the Bleeding—So Why Aren't the Value Masters Buying at $338?](UNH/UNH-earnings-2026Q3.md) | UNH | 财报 |
 | 2026-12-19 | [UnitedHealth Group (NYSE: UNH) — Q3 2026 Earnings Deep-Dive Research Draft](UNH/UNH-earnings-2026Q3-research-draft.md) | UNH | 财报 |
 | 2026-12-19 | [Reader Review Report: UnitedHealth Group (UNH) Q3 2026 Article](UNH/UNH-earnings-2026Q3-reader-review.md) | UNH | 财报 |
-| 2026-12-19 | [NVR 去劣筛选：7条指标全部通过](NVR/NVR-quality-screen-20261219.md) | NVR | 筛选 |
 | 2026-12-19 | [Crocs, Inc. (NASDAQ: CROX) — 10-Year Capital Allocation Scorecard & Owner Earnings Audit](Crocs/Crocs-capital-allocation-20261219.md) | Crocs | 研究 |
 | 2026-12-19 | [大空头：京东市销率不足0.20倍，百度总现金比市值高约25%](恒生科技/恒生科技-公众号-纯文字版-20261219.md) | 恒生科技 | 公众号 |
 | 2026-12-19 | [紫金矿业投资研究报告：高盈利低倍数下的周期博弈、产能成长与治理考验](紫金矿业/紫金矿业-investment-research-20261219.md) | 紫金矿业 | 研究 |
@@ -52,8 +54,6 @@
 | 2026-12-16 | [伯里再谈港股｜为什么同时持有京东和美团，却对快手格外谨慎？](恒生科技/迈克尔伯里港股第三篇-摘译与解读-20261216.md) | 恒生科技 | 研究 |
 | 2026-12-15 | [Adobe Inc. (NASDAQ: ADBE) — Comprehensive Investment Research Report](Adobe/Adobe-research-20261215.md) | Adobe | 研究 |
 | 2026-12-12 | [阿里巴巴的云业务越卖越多，每股能留下多少钱？](阿里巴巴/阿里巴巴-investment-team-20261212.md) | 阿里巴巴 | 研究 |
-| 2026-12-12 | [蚂蚁数科披露了客户留存，离股权估值还差什么？](蚂蚁数科/蚂蚁数科-investment-team-20261212.md) | 蚂蚁数科 | 研究 |
-| 2026-12-12 | [茅台分红已定，现金流翻倍为何仍要看卖酒回款？](茅台/贵州茅台-investment-team-20261212.md) | 茅台 | 研究 |
 
 ---
 
@@ -1725,6 +1725,16 @@
 </details>
 
 <details>
+<summary><b>NVR</b> · 4 份 · 最近 2027-01-01</summary>
+
+- `2027-01-01` [NVR, Inc. (NYSE: NVR) — Four-Master Investment Research Report](NVR/NVR-research-20270101.md) — 研究
+- `2027-01-01` [NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before](NVR/NVR-quality-screen-20270101.md) — 筛选
+- `2027-01-01` [NVR (NYSE: NVR) Five-Year Earnings Review, FY2021–FY2025 and 9M 2026: Buybacks Hid a Profit Decline, and the Land Bill Is Still Growing](NVR/NVR-earnings-FY2021-FY2025-精读-20270101.md) — 财报
+- `2026-12-19` [NVR 去劣筛选：7条指标全部通过](NVR/NVR-quality-screen-20261219.md) — 筛选
+
+</details>
+
+<details>
 <summary><b>腾讯快手比较</b> · 4 份 · 最近 2026-10-25</summary>
 
 
@@ -1898,13 +1908,6 @@
 <summary><b>Intel</b> · 1 份 · 最近 2026-06-23</summary>
 
 - `2026-06-23` [英特尔（NASDAQ: INTC）投资研究报告](Intel/Intel-investment-research-20260623.md) — 研究
-
-</details>
-
-<details>
-<summary><b>NVR</b> · 1 份 · 最近 2026-12-19</summary>
-
-- `2026-12-19` [NVR 去劣筛选：7条指标全部通过](NVR/NVR-quality-screen-20261219.md) — 筛选
 
 </details>
 
@@ -2200,8 +2203,9 @@
 ## 专题研究
 
 <details>
-<summary><b>综合与横评</b> · 88 份 · 最近 2026-12-19</summary>
+<summary><b>综合与横评</b> · 89 份 · 最近 2027-01-01</summary>
 
+- `2027-01-01` [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](HomeBuilding-funnel-20270101.md) — 筛选
 - `2026-12-19` [AI 应用漏斗筛选：90 家到 3 家（2026-12）](AI应用-funnel-20261219.md) — 筛选
 - `2026-12-19` [AI 全产业链漏斗筛选：98 家到 3 家（2026-12）](AI全产业链-funnel-20261219.md) — 筛选
 - `2026-12-19` [AI Full Value Chain Funnel Screen: 98 Companies to 3 (Dec 2026, English)](AI全产业链-funnel-20261219-en.md) — 筛选
@@ -2298,15 +2302,15 @@
 
 - `2026-12-24` [读 Anthropic｜AI 批量造出强化学习环境，谁来挑那 2%？](AI产业研究/Anthropic-AI如何改变AI研究-20261224.md) — 研究
 - `2026-12-22` [当智能越来越廉价，普通打工人的未来在哪里？](AI产业研究/公众号-当智能越来越廉价普通打工人的未来在哪里-20261222.md) — 公众号
-- `2026-12-21` [重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？](AI产业研究/AI-2027-中文摘译与解读-20261221.md) — 研究
+- `2026-12-21` [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) — 研究
+- `2026-12-21` [从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录](AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md) — 研究
+- `2026-12-21` [《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？](AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md) — 研究
 
 *METR-Anthropic研发加速评估*
 
 - `2026-12-21` [读 METR｜Anthropic 一年取得近两年进展，多少能归功于 AI？](AI产业研究/METR-Anthropic研发加速评估-20261221/METR评估Anthropic研发加速-解读与总结-20261221.md) — 研究
 
-- `2026-12-21` [从《AI 2027》到《AI 2040》｜AI Futures Project 历次预测、修订与研究目录](AI产业研究/AI-Futures-Project-报告与预测更新-20261221.md) — 研究
-- `2026-12-21` [《AI 2027》与《AI 2040》证据复盘｜AI 何时能独立研发，人类还能决定研发速度吗？](AI产业研究/AI-2027-预测时间线与证据复盘-20261221.md) — 研究
-- `2026-12-21` [“大睡理论”对吗？读《Sleep Is All You Need》，算清等下一代模型的代价](AI产业研究/大睡理论与Sleep-Is-All-You-Need-20261221.md) — 研究
+- `2026-12-21` [重读《AI 2027》｜当 AI 开始替人选实验，谁还知道它改了什么？](AI产业研究/AI-2027-中文摘译与解读-20261221.md) — 研究
 - `2026-12-04` [M4 的 27 个开源第一，和它不是第一的六个基准](AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md) — 公众号
 - `2026-12-02` [Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？](AI产业研究/跨AI产品的上下文迁移研究-20261202.md) — 研究
 - `2026-11-17` [中美 AI 创业并购与创业选址：高价收购买的是什么，技术创始人应该去哪里？](AI产业研究/中美AI创业并购与创业选址研究-20261117.md) — 研究
