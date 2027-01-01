@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2389 份报告** · **123 家公司** · **29 个专题** · 最近更新 2027-01-01
+**2390 份报告** · **123 家公司** · **29 个专题** · 最近更新 2027-01-01
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -18,6 +18,7 @@
 | 2027-01-01 | [NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before](NVR/NVR-quality-screen-20270101.md) | NVR | 筛选 |
 | 2027-01-01 | [NVR (NYSE: NVR) Five-Year Earnings Review, FY2021–FY2025 and 9M 2026: Buybacks Hid a Profit Decline, and the Land Bill Is Still Growing](NVR/NVR-earnings-FY2021-FY2025-精读-20270101.md) | NVR | 财报 |
 | 2027-01-01 | [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](HomeBuilding-funnel-20270101.md) | 综合与横评 | 筛选 |
+| 2026-12-30 | [巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司](巴菲特式选股-美股港股A股全市场筛选-20261230.md) | 综合与横评 | 筛选 |
 | 2026-12-25 | [T-Mobile US Quality Screen: Pass on All 7 Metrics, but the Sprint Years (2020–2022) Would Have Failed on Their Own](T-Mobile/T-Mobile-quality-screen-20261225.md) | T-Mobile | 筛选 |
 | 2026-12-25 | [Build-A-Bear Workshop (NYSE: BBW) — Capital Allocation Scorecard & Owner Earnings Audit](Build-A-Bear/Build-A-Bear-capital-allocation-20261225.md) | Build-A-Bear | 研究 |
 | 2026-12-25 | [T-Mobile US (NASDAQ: TMUS) — Four-Master Investment Research Report](T-Mobile/T-Mobile-research-20261225.md) | T-Mobile | 研究 |
@@ -34,7 +35,6 @@
 | 2026-12-19 | [Lennar Quality Screen: Boundary Pass, Cash Conversion Needs Re-check](Lennar/Lennar-quality-screen-en-20261219.md) | Lennar | 筛选 |
 | 2026-12-19 | [Lennar 去劣筛选：边界通过，现金转化一条待复核](Lennar/Lennar-quality-screen-20261219.md) | Lennar | 筛选 |
 | 2026-12-19 | [AI 应用漏斗筛选：90 家到 3 家（2026-12）](AI应用-funnel-20261219.md) | 综合与横评 | 筛选 |
-| 2026-12-19 | [AI 全产业链漏斗筛选：98 家到 3 家（2026-12）](AI全产业链-funnel-20261219.md) | 综合与横评 | 筛选 |
 | 2026-12-19 | [UnitedHealth Stopped the Bleeding—So Why Aren't the Value Masters Buying at $338?](UNH/UNH-earnings-2026Q3.md) | UNH | 财报 |
 | 2026-12-19 | [UnitedHealth Group (NYSE: UNH) — Q3 2026 Earnings Deep-Dive Research Draft](UNH/UNH-earnings-2026Q3-research-draft.md) | UNH | 财报 |
 | 2026-12-19 | [Reader Review Report: UnitedHealth Group (UNH) Q3 2026 Article](UNH/UNH-earnings-2026Q3-reader-review.md) | UNH | 财报 |
@@ -2203,9 +2203,10 @@
 ## 专题研究
 
 <details>
-<summary><b>综合与横评</b> · 89 份 · 最近 2027-01-01</summary>
+<summary><b>综合与横评</b> · 90 份 · 最近 2027-01-01</summary>
 
 - `2027-01-01` [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](HomeBuilding-funnel-20270101.md) — 筛选
+- `2026-12-30` [巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司](巴菲特式选股-美股港股A股全市场筛选-20261230.md) — 筛选
 - `2026-12-19` [AI 应用漏斗筛选：90 家到 3 家（2026-12）](AI应用-funnel-20261219.md) — 筛选
 - `2026-12-19` [AI 全产业链漏斗筛选：98 家到 3 家（2026-12）](AI全产业链-funnel-20261219.md) — 筛选
 - `2026-12-19` [AI Full Value Chain Funnel Screen: 98 Companies to 3 (Dec 2026, English)](AI全产业链-funnel-20261219-en.md) — 筛选

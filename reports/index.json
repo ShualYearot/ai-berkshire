@@ -1,6 +1,6 @@
 {
-  "count": 2601,
-  "published": 2389,
+  "count": 2602,
+  "published": 2390,
   "drafts": 212,
   "reports": [
     {
@@ -44,6 +44,17 @@
       "series": "",
       "type": "筛选",
       "date": "2027-01-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司",
+      "path": "reports/巴菲特式选股-美股港股A股全市场筛选-20261230.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-30",
       "date_source": "文件名",
       "ticker": ""
     },

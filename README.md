@@ -22,7 +22,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2389 份报告（含底稿）· 123 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2027-01-01。
+> 📊 全部 2390 份报告（含底稿）· 123 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2027-01-01。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -705,7 +705,7 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2389 份报告 · 123 家公司 · 29 个专题 · 更新至 2027-01-01
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2390 份报告 · 123 家公司 · 29 个专题 · 更新至 2027-01-01
 
 最近更新：
 
@@ -714,9 +714,9 @@ REM 可选：安装 Codex slash prompts
 | 2027-01-01 | [NVR, Inc. (NYSE: NVR) — Four-Master Investment Research Report](reports/NVR/NVR-research-20270101.md) | NVR |
 | 2027-01-01 | [NVR Quality Screen: Passes All 7 Rules, but Cash Conversion Failed Once Before](reports/NVR/NVR-quality-screen-20270101.md) | NVR |
 | 2027-01-01 | [Home Building Funnel: 81 Listed Builders to 2 Finalists, 1 Watch Name and 2 Cyclical Positions](reports/HomeBuilding-funnel-20270101.md) | 综合与横评 |
+| 2026-12-30 | [巴菲特式选股｜从美股、港股和 A 股筛出 140 家公司](reports/巴菲特式选股-美股港股A股全市场筛选-20261230.md) | 综合与横评 |
 | 2026-12-25 | [T-Mobile US Quality Screen: Pass on All 7 Metrics, but the Sprint Years (2020–2022) Would Have Failed on Their Own](reports/T-Mobile/T-Mobile-quality-screen-20261225.md) | T-Mobile |
 | 2026-12-25 | [Build-A-Bear Workshop (NYSE: BBW) — Capital Allocation Scorecard & Owner Earnings Audit](reports/Build-A-Bear/Build-A-Bear-capital-allocation-20261225.md) | Build-A-Bear |
-| 2026-12-25 | [T-Mobile US (NASDAQ: TMUS) — Four-Master Investment Research Report](reports/T-Mobile/T-Mobile-research-20261225.md) | T-Mobile |
 
 <!-- REPORTS-INDEX:END -->
 
